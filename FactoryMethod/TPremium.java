@@ -1,3 +1,4 @@
+package FactoryMethod;
 public class TPremium implements Tarjetas {
 
     private double costoAnual;
